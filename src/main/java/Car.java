@@ -1,4 +1,9 @@
-package PACKAGE_NAME;
+public class Car extends  Vehicle {
+    private String carType;
 
-public class Car {
+    public Car(String carType, String color){
+        super(color);
+        this.carType = carType;
+        System.out.println("Car type: " + carType + "\nCar color: " + color);
+    }
 }
